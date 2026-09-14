@@ -1,120 +1,26 @@
-# 🚀 Manasvi Yeole Portfolio
+# My Portfolio
 
-A futuristic personal portfolio website showcasing my journey as a Software Engineer, Web Developer, and AI/ML Enthusiast. Built with a modern cyber-inspired design, interactive UI elements, glassmorphism effects, dynamic animations, and responsive layouts.
+A sleek, single-page personal portfolio website designed to showcase projects, skills, and professional experience. Includes an integrated resume for easy access.
 
-## 🌟 Features
+## 🚀 Tech Stack
 
-* Modern futuristic UI inspired by AI dashboards
-* Responsive design for desktop and mobile devices
-* Interactive project showcase
-* Animated particle cursor effects
-* Glassmorphism cards and neon accents
-* Skills dashboard
-* About Me section
-* Contact section with social links
-* Resume access
-* Smooth navigation between sections
+- **Frontend:** HTML5, CSS3
+- **Styling:** Custom CSS (`style.css`)
+- **Assets:** PDF Resume Integration
 
-## 🛠️ Technologies Used
+## 🏗 Architecture & System Design
 
-### Frontend
+The website utilizes a clean, single-page architecture:
+- **`index.html`**: The core structural file containing all sections (About, Projects, Skills) in a unified view for seamless scrolling.
+- **`style.css`**: Provides responsive styling, layout management, and visual design elements.
+- **Resume:** Direct link to `Manasvi_Yeole_Resume.pdf` for recruiters and clients.
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla)
+## ⚙️ Setup & Installation
 
-### Design & UI
+This project is a static site and runs natively in the browser without any build tools.
 
-* Orbitron Font
-* Poppins Font
-* CSS Grid
-* Flexbox
-* Glassmorphism Effects
-* Neon Glow Effects
-* Interactive Animations
-
-## 📂 Project Structure
-
-```text
-Portfolio/
-│
-├── index.html
-├── style.css
-└── resume.pdf
-```
-
-## 👨‍💻 About Me
-
-I am a Computer Science student passionate about creating interactive web experiences, exploring Full Stack Development, and diving deep into Artificial Intelligence and Machine Learning.
-
-My interests include:
-
-* Web Development
-* Full Stack Engineering
-* Artificial Intelligence
-* Machine Learning
-* UI/UX Design
-* Open Source Contributions
-* Problem Solving
-
-## 🚀 Featured Projects
-
-### PrivacyGuard AI
-
-Browser extension designed to prevent accidental leakage of sensitive information while interacting with Large Language Models.
-
-**Tech Stack:** HTML, CSS, JavaScript, AI
-
-### EpiControl-AI
-
-Q-Learning powered disease spread simulation platform for epidemic control and decision-making.
-
-**Tech Stack:** Python, Reinforcement Learning, Streamlit
-
-### AI Cattle Breed Classification
-
-Real-time cattle breed identification system using YOLOv8 computer vision models.
-
-**Tech Stack:** Python, YOLOv8, OpenCV
-
-### AI-Native Intent-Centric App Development
-
-AI-powered platform that converts natural language requirements into deployable application specifications.
-
-**Tech Stack:** React.js, JavaScript, LLM Integration
-
-## 🏆 Achievements
-
-* Winner – Ciphathon
-* Winner – CUKCS-AIthon
-* IEEE Lead
-* Smart India Hackathon Participant
-* Multiple AI/ML and Full Stack Development Projects
-
-## 📫 Connect With Me
-
-### Email
-
-[manasviyeole@gmail.com](mailto:manasviyeole@gmail.com)
-
-### GitHub
-
-https://github.com/Manasvi-hub
-
-### LinkedIn
-
-https://www.linkedin.com/in/manasvi-yeole-890400314/
-
-## 💡 Future Improvements
-
-* Advanced AI-inspired visual effects
-* Dark/Light mode toggle
-* Dynamic project filtering
-* Blog section
-* Interactive project demos
-* GitHub contribution integration
-* Deployment analytics
-
----
-
-⭐ If you like this project, feel free to fork it and use it as inspiration for your own portfolio.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Manasvi-hub/my_portfolio.git
+   ```
+2. Open `index.html` in your preferred web browser.
